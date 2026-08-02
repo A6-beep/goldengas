@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif-natural {
+    font-family: 'Lora', Georgia, serif;
+  }
+  .font-sans-natural {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+  .font-arabic {
+    font-family: 'Amiri', serif;
+  }
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #FAF7F2;
+  color: #1c1917;
+}
+
+/* Natural Tones styling helpers */
+.bg-natural-canvas {
+  background-color: #FAF7F2;
+}
+
+.bg-natural-card {
+  background-color: #FFFFFF;
+}
+
+.bg-natural-warm {
+  background-color: #F4EFE6;
+}
+
+.border-natural {
+  border-color: #E7DFD3;
+}
